@@ -46,6 +46,7 @@ var builds = await client.Builds
 ```
 This query is similar to `https://buildserver.mycompany.net/app/rest/builds?locator=agent:(name:linux-blade-076-vm-13),count:50`
 
+[All Locators](https://github.com/ISBronny/TeamCityAPI/wiki/Locators)
 ### Includes
 You can get children in request:
 ```csharp
