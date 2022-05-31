@@ -3,14 +3,14 @@ This library provides a convenient interface for getting data from your TeamCity
 ## Install
 ##### Package manager:
 ```
-Install-Package TeamCityAPI -Version 0.1.1
+Install-Package TeamCityAPI -Version 1.0.0
 ```
 
 ##### .NET CLI:
 ```
-dotnet add package TeamCityAPI --version 0.1.1
+dotnet add package TeamCityAPI --version 1.0.0
 ```
-NuGet: https://www.nuget.org/packages/TeamCityAPI/0.1.1
+NuGet: https://www.nuget.org/packages/TeamCityAPI/1.0.0
 
 ## Basics
 ### TeamCityClient
